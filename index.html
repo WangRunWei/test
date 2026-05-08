@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>极速科技 - 未来汽车</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">极速科技</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active" data-page="home">首页</a></li>
+                <li><a href="#models" class="nav-link" data-page="models">所有车型</a></li>
+                <li><a href="#technology" class="nav-link" data-page="technology">核心技术</a></li>
+                <li><a href="#factory" class="nav-link" data-page="factory">汽车工厂</a></li>
+                <li><a href="#service" class="nav-link" data-page="service">服务介绍</a></li>
+                <li><a href="#login" class="nav-link" data-page="login">登录</a></li>
+                <li><a href="#register" class="nav-link btn-register" data-page="register">注册</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页 -->
+    <section id="home" class="page active">
+        <!-- 英雄区域 -->
+        <div class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">重新定义</span>
+                    <span class="title-line highlight">未来出行</span>
+                </h1>
+                <p class="hero-subtitle">突破界限，智造未来</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">立即预约</button>
+                    <button class="btn btn-secondary">了解详情</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="car-silhouette"></div>
+                <div class="speed-lines"></div>
+            </div>
+        </div>
+
+        <!-- 热销车型 -->
+        <div class="section hot-models">
+            <div class="container">
+                <h2 class="section-title">热销车型</h2>
+                <div class="models-grid">
+                    <div class="model-card">
+                        <div class="model-visual">
+                            <div class="car-icon car-sports"></div>
+                            <div class="model-badge hot">热销</div>
+                        </div>
+                        <div class="model-info">
+                            <h3>极速 X7</h3>
+                            <p class="model-tagline">性能怪兽，引领速度</p>
+                            <div class="model-specs">
+                                <span class="spec">2.9秒百公里加速</span>
+                                <span class="spec">800km续航</span>
+                            </div>
+                            <button class="btn btn-outline">查看详情</button>
+                        </div>
+                    </div>
+                    <div class="model-card">
+                        <div class="model-visual">
+                            <div class="car-icon car-suv"></div>
+                            <div class="model-badge hot">热销</div>
+                        </div>
+                        <div class="model-info">
+                            <h3>极速 S9</h3>
+                            <p class="model-tagline">豪华SUV，尊享体验</p>
+                            <div class="model-specs">
+                                <span class="spec">智能四驱系统</span>
+                                <span class="spec">L3自动驾驶</span>
+                            </div>
+                            <button class="btn btn-outline">查看详情</button>
+                        </div>
+                    </div>
+                    <div class="model-card">
+                        <div class="model-visual">
+                            <div class="car-icon car-sedan"></div>
+                            <div class="model-badge hot">热销</div>
+                        </div>
+                        <div class="model-info">
+                            <h3>极速 E5</h3>
+                            <p class="model-tagline">都市精英，品质之选</p>
+                            <div class="model-specs">
+                                <span class="spec">超长续航</span>
+                                <span class="spec">智能座舱</span>
+                            </div>
+                            <button class="btn btn-outline">查看详情</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 新车型 -->
+        <div class="section new-models">
+            <div class="container">
+                <h2 class="section-title">全新发布</h2>
+                <div class="new-model-card">
+                    <div class="new-model-visual">
+                        <div class="car-icon car-concept"></div>
+                        <div class="new-badge new">NEW</div>
+                        <div class="glow-effect"></div>
+                    </div>
+                    <div class="new-model-info">
+                        <h3>极速 概念车 Z1</h3>
+                        <p class="new-description">革命性的设计理念，重新定义电动超跑。采用全新固态电池技术，实现1000km超长续航，1.9秒破百的极致性能。</p>
+                        <div class="new-features">
+                            <div class="feature">
+                                <span class="feature-icon">⚡</span>
+                                <span>固态电池技术</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-icon">🚀</span>
+                                <span>1.9秒百公里加速</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-icon">🌟</span>
+                                <span>1000km超长续航</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-icon">🤖</span>
+                                <span>L4级自动驾驶</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary">立即预订</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 所有车型页面 -->
+    <section id="models" class="page">
+        <div class="container">
+            <h1 class="page-title">全系车型</h1>
+            <p class="page-subtitle">探索我们的完整产品线，找到最适合您的车型</p>
+
+            <div class="models-filter">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="sports">跑车</button>
+                <button class="filter-btn" data-filter="suv">SUV</button>
+                <button class="filter-btn" data-filter="sedan">轿车</button>
+                <button class="filter-btn" data-filter="concept">概念车</button>
+            </div>
+
+            <div class="all-models-grid">
+                <!-- 跑车 -->
+                <div class="model-detail-card" data-category="sports">
+                    <div class="model-detail-visual">
+                        <div class="car-icon car-sports"></div>
+                        <div class="price-tag">¥ 89.9万起</div>
+                    </div>
+                    <div class="model-detail-info">
+                        <h3>极速 X7</h3>
+                        <div class="model-tags">
+                            <span class="tag">高性能</span>
+                            <span class="tag">电动超跑</span>
+                        </div>
+                        <div class="model-advantages">
+                            <div class="advantage">
+                                <span class="advantage-icon">⚡</span>
+                                <div class="advantage-text">
+                                    <strong>极致性能</strong>
+                                    <p>2.9秒百公里加速，体验推背感</p>
+                                </div>
+                            </div>
+                            <div class="advantage">
+                                <span class="advantage-icon">🔋</span>
+                                <div class="advantage-text">
+                                    <strong>超长续航</strong>
+                                    <p>800km续航里程，告别里程焦虑</p>
+                                </div>
+                            </div>
+                            <div class="advantage">
+                                <span class="advantage-icon">🎨</span>
+                                <div class="advantage-text">
+                                    <strong>空气动力学</strong>
+                                    <p>风阻系数仅0.21，提升性能表现</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-configure">在线选配</button>
+                    </div>
+                </div>
+
+                <!-- SUV -->
+                <div class="model-detail-card" data-category="suv">
+                    <div class="model-detail-visual">
+                        <div class="car-icon car-suv"></div>
+                        <div class="price-tag">¥ 45.9万起</div>
+                    </div>
+                    <div class="model-detail-info">
+                        <h3>极速 S9</h3>
+                        <div class="model-tags">
+                            <span class="tag">豪华</span>
+                            <span class="tag">智能</span>
+                        </div>
+                        <div class="model-advantages">
+                            <div class="advantage">
+                                <span class="advantage-icon">🛋️</span>
+                                <div class="advantage-text">
+                                    <strong>豪华空间</strong>
+                                    <p>7座布局，享受宽敞舒适</p>
+                                </div>
+                            </div>
+                            <div class="advantage">
+                                <span class="advantage-icon">🤖</span>
+                                <div class="advantage-text">
+                                    <strong>智能驾驶</strong>
+                                    <p>L3级自动驾驶，安全出行</p>
+                                </div>
+                            </div>
+                            <div class="advantage">
+                                <span class="advantage-icon">🏔️</span>
+                                <div class="advantage-text">
+                                    <strong>全地形能力</strong>
+                                    <p>智能四驱，征服各种路况</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-configure">在线选配</button>
+                    </div>
+                </div>
+
+                <!-- 轿车 -->
+                <div class="model-detail-card" data-category="sedan">
+                    <div class="model-detail-visual">
+                        <div class="car-icon car-sedan"></div>
+                        <div class="price-tag">¥ 32.9万起</div>
+                    </div>
+                    <div class="model-detail-info">
+                        <h3>极速 E5</h3>
+                        <div class="model-tags">
+                            <span class="tag">智能</span>
+                            <span class="tag">经济</span>
+                        </div>
+                        <div class="model-advantages">
+                            <div class="advantage">
+                                <span class="advantage-icon">💰</span>
+                                <div class="advantage-text">
+                                    <strong>经济实惠</strong>
+                                    <p>超低使用成本，省钱省心</p>
+                                </div>
+                            </div>
+                            <div class="advantage">
+                                <span class="advantage-icon">🏠</span>
+                                <div class="advantage-text">
+                                    <strong>智能座舱</strong>
+                                    <p>AI语音助手，智能互联</p>
+                                </div>
+                            </div>
+                            <div class="advantage">
+                                <span class="advantage-icon">🔌</span>
+                                <div class="advantage-text">
+                                    <strong>超快充电</strong>
+                                    <p>15分钟充电80%，便捷出行</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-configure">在线选配</button>
+                    </div>
+                </div>
+
+                <!-- 概念车 -->
+                <div class="model-detail-card" data-category="concept">
+                    <div class="model-detail-visual">
+                        <div class="car-icon car-concept"></div>
+                        <div class="price-tag">¥ 159.9万起</div>
+                        <div class="limited-badge">限量版</div>
+                    </div>
+                    <div class="model-detail-info">
+                        <h3>极速 概念车 Z1</h3>
+                        <div class="model-tags">
+                            <span class="tag">未来科技</span>
+                            <span class="tag">限量</span>
+                        </div>
+                        <div class="model-advantages">
+                            <div class="advantage">
+                                <span class="advantage-icon">🔬</span>
+                                <div class="advantage-text">
+                                    <strong>固态电池</strong>
+                                    <p>革命性技术，1000km续航</p>
+                                </div>
+                            </div>
+                            <div class="advantage">
+                                <span class="advantage-icon">🚀</span>
+                                <div class="advantage-text">
+                                    <strong>极致性能</strong>
+                                    <p>1.9秒百公里加速</p>
+                                </div>
+                            </div>
+                            <div class="advantage">
+                                <span class="advantage-icon">🧠</span>
+                                <div class="advantage-text">
+                                    <strong>L4自动驾驶</strong>
+                                    <p>完全自动驾驶，未来已来</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-configure">在线选配</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心技术页面 -->
+    <section id="technology" class="page">
+        <div class="container">
+            <h1 class="page-title">核心技术</h1>
+            <p class="page-subtitle">领先科技，驱动未来</p>
+
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="tech-icon">⚡</div>
+                    <h3>固态电池技术</h3>
+                    <p>革命性固态电池技术，能量密度提升50%，充电速度提升3倍，续航里程突破1000公里。</p>
+                    <div class="tech-comparison">
+                        <h4>技术对比</h4>
+                        <div class="comparison-item">
+                            <span class="comparison-label">能量密度</span>
+                            <div class="comparison-bar">
+                                <div class="bar us" style="width: 60%">传统 400Wh/kg</div>
+                                <div class="bar them" style="width: 100%">我们 600Wh/kg</div>
+                            </div>
+                        </div>
+                        <div class="comparison-item">
+                            <span class="comparison-label">充电速度</span>
+                            <div class="comparison-bar">
+                                <div class="bar us" style="width: 40%">传统 45分钟</div>
+                                <div class="bar them" style="width: 100%">我们 15分钟</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon">🤖</div>
+                    <h3>AI智能驾驶</h3>
+                    <p>自主研发AI芯片，算力达1000TOPS，支持L4级自动驾驶，全方位保障行车安全。</p>
+                    <div class="tech-comparison">
+                        <h4>技术对比</h4>
+                        <div class="comparison-item">
+                            <span class="comparison-label">算力</span>
+                            <div class="comparison-bar">
+                                <div class="bar us" style="width: 30%">同行 300TOPS</div>
+                                <div class="bar them" style="width: 100%">我们 1000TOPS</div>
+                            </div>
+                        </div>
+                        <div class="comparison-item">
+                            <span class="comparison-label">响应速度</span>
+                            <div class="comparison-bar">
+                                <div class="bar us" style="width: 50%">同行 100ms</div>
+                                <div class="bar them" style="width: 100%">我们 50ms</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon">🔧</div>
+                    <h3>智能电驱系统</h3>
+                    <p>高效永磁同步电机，效率达97.5%，能量回收率提升40%，实现真正的高效节能。</p>
+                    <div class="tech-comparison">
+                        <h4>技术对比</h4>
+                        <div class="comparison-item">
+                            <span class="comparison-label">电机效率</span>
+                            <div class="comparison-bar">
+                                <div class="bar us" style="width: 92%">同行 94%</div>
+                                <div class="bar them" style="width: 100%">我们 97.5%</div>
+                            </div>
+                        </div>
+                        <div class="comparison-item">
+                            <span class="comparison-label">能量回收</span>
+                            <div class="comparison-bar">
+                                <div class="bar us" style="width: 50%">同行 20%</div>
+                                <div class="bar them" style="width: 100%">我们 40%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon">🌐</div>
+                    <h3>云端智能系统</h3>
+                    <p>车云协同智能系统，实时优化行车策略，AI学习驾驶习惯，越开越智能。</p>
+                    <div class="tech-comparison">
+                        <h4>技术对比</h4>
+                        <div class="comparison-item">
+                            <span class="comparison-label">响应时间</span>
+                            <div class="comparison-bar">
+                                <div class="bar us" style="width: 60%">同行 200ms</div>
+                                <div class="bar them" style="width: 100%">我们 100ms</div>
+                            </div>
+                        </div>
+                        <div class="comparison-item">
+                            <span class="comparison-label">数据安全</span>
+                            <div class="comparison-bar">
+                                <div class="bar us" style="width: 70%">同行 AES-256</div>
+                                <div class="bar them" style="width: 100%">我们 量子加密</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 汽车工厂页面 -->
+    <section id="factory" class="page">
+        <div class="container">
+            <h1 class="page-title">智能工厂</h1>
+            <p class="page-subtitle">工业4.0标准，智能制造典范</p>
+
+            <div class="factory-intro">
+                <div class="factory-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">98.5%</div>
+                        <div class="stat-label">自动化率</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">45秒</div>
+                        <div class="stat-label">下线一台车</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">0.01mm</div>
+                        <div class="stat-label">制造精度</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">质量合格率</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="production-process">
+                <h2 class="section-title">生产流程</h2>
+                <div class="process-timeline">
+                    <div class="process-step">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h3>冲压车间</h3>
+                            <p>使用6000吨级冲压机，将钢板精准冲压成车身部件，精度控制在0.01mm以内。</p>
+                            <div class="step-visual">
+                                <div class="factory-icon stamping"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h3>焊接车间</h3>
+                            <p>300台机器人协同作业，实现车身全自动焊接，焊点精准度达100%。</p>
+                            <div class="step-visual">
+                                <div class="factory-icon welding"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h3>涂装车间</h3>
+                            <p>采用环保水性漆，经过电泳、中涂、色漆、清漆四道工序，漆面光泽度达95度。</p>
+                            <div class="step-visual">
+                                <div class="factory-icon painting"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <h3>总装车间</h3>
+                            <p>智能AGV小车精准配送零部件，工人与机器人协同完成总装，45分钟完成整车装配。</p>
+                            <div class="step-visual">
+                                <div class="factory-icon assembly"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">05</div>
+                        <div class="step-content">
+                            <h3>检测车间</h3>
+                            <p>100%全检，包括四轮定位、灯光检测、密封性测试、路试等300+项检测，确保每台车完美交付。</p>
+                            <div class="step-visual">
+                                <div class="factory-icon testing"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服务介绍页面 -->
+    <section id="service" class="page">
+        <div class="container">
+            <h1 class="page-title">尊享服务</h1>
+            <p class="page-subtitle">全程无忧，尊享体验</p>
+
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>售后服务</h3>
+                    <ul class="service-list">
+                        <li>4年/10万公里免费质保</li>
+                        <li>24小时道路救援</li>
+                        <li>免费上门取送车</li>
+                        <li>终身免费基础保养</li>
+                    </ul>
+                    <button class="btn btn-outline">预约服务</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>充电服务</h3>
+                    <ul class="service-list">
+                        <li>家用充电桩免费安装</li>
+                        <li>全国充电网络互联互通</li>
+                        <li>超充站15分钟充电80%</li>
+                        <li>充电费用每月补贴</li>
+                    </ul>
+                    <button class="btn btn-outline">申请充电桩</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>保险服务</h3>
+                    <ul class="service-list">
+                        <li>专属保险方案</li>
+                        <li>理赔绿色通道</li>
+                        <li>免费代步车服务</li>
+                        <li>保险费率优惠</li>
+                    </ul>
+                    <button class="btn btn-outline">咨询保险</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>智能服务</h3>
+                    <ul class="service-list">
+                        <li>远程诊断与OTA升级</li>
+                        <li>专属管家服务</li>
+                        <li>智能客服24小时在线</li>
+                        <li>车主社区互动</li>
+                    </ul>
+                    <button class="btn btn-outline">下载APP</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎓</div>
+                    <h3>金融服务</h3>
+                    <ul class="service-list">
+                        <li>0首付购车方案</li>
+                        <li>超低费率贷款</li>
+                        <li>灵活还款方式</li>
+                        <li>置换评估服务</li>
+                    </ul>
+                    <button class="btn btn-outline">计算月供</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🌟</div>
+                    <h3>会员服务</h3>
+                    <ul class="service-list">
+                        <li>积分兑换礼品</li>
+                        <li>专属活动邀请</li>
+                        <li>机场高铁贵宾服务</li>
+                        <li>高端酒店合作优惠</li>
+                    </ul>
+                    <button class="btn btn-outline">加入会员</button>
+                </div>
+            </div>
+
+            <div class="service-channels">
+                <h2 class="section-title">服务渠道</h2>
+                <div class="channel-grid">
+                    <div class="channel-item">
+                        <div class="channel-icon">📞</div>
+                        <h3>客服热线</h3>
+                        <p>400-888-9999</p>
+                        <span class="channel-desc">7×24小时服务</span>
+                    </div>
+                    <div class="channel-item">
+                        <div class="channel-icon">💬</div>
+                        <h3>在线客服</h3>
+                        <p>官网/APP/小程序</p>
+                        <span class="channel-desc">即时响应</span>
+                    </div>
+                    <div class="channel-item">
+                        <div class="channel-icon">🏪</div>
+                        <h3>体验中心</h3>
+                        <p>全国200+城市</p>
+                        <span class="channel-desc">预约到店体验</span>
+                    </div>
+                    <div class="channel-item">
+                        <div class="channel-icon">📧</div>
+                        <h3>邮箱反馈</h3>
+                        <p>service@jisutech.com</p>
+                        <span class="channel-desc">24小时内回复</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 登录页面 -->
+    <section id="login" class="page">
+        <div class="auth-container">
+            <div class="auth-box">
+                <h2 class="auth-title">登录</h2>
+                <form class="auth-form" id="loginForm">
+                    <div class="form-group">
+                        <label for="login-email">邮箱/手机号</label>
+                        <input type="text" id="login-email" class="form-input" placeholder="请输入邮箱或手机号" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">密码</label>
+                        <input type="password" id="login-password" class="form-input" placeholder="请输入密码" required>
+                    </div>
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="remember">
+                            <span>记住我</span>
+                        </label>
+                        <a href="#" class="forgot-password">忘记密码？</a>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">登录</button>
+                    <div class="auth-divider">
+                        <span>或</span>
+                    </div>
+                    <div class="social-login">
+                        <button class="btn btn-social">
+                            <span class="social-icon">微信</span>
+                            <span>微信登录</span>
+                        </button>
+                    </div>
+                    <div class="auth-switch">
+                        还没有账号？<a href="#register" class="switch-link" data-page="register">立即注册</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 注册页面 -->
+    <section id="register" class="page">
+        <div class="auth-container">
+            <div class="auth-box">
+                <h2 class="auth-title">注册</h2>
+                <form class="auth-form" id="registerForm">
+                    <div class="form-group">
+                        <label for="register-name">姓名</label>
+                        <input type="text" id="register-name" class="form-input" placeholder="请输入您的姓名" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-phone">手机号</label>
+                        <input type="tel" id="register-phone" class="form-input" placeholder="请输入手机号" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-email">邮箱</label>
+                        <input type="email" id="register-email" class="form-input" placeholder="请输入邮箱" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-password">密码</label>
+                        <input type="password" id="register-password" class="form-input" placeholder="请设置密码（6-20位）" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-confirm">确认密码</label>
+                        <input type="password" id="register-confirm" class="form-input" placeholder="请再次输入密码" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="agree-terms" required>
+                            <span>我已阅读并同意<a href="#" class="link">《用户协议》</a>和<a href="#" class="link">《隐私政策》</a></span>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">注册</button>
+                    <div class="auth-switch">
+                        已有账号？<a href="#login" class="switch-link" data-page="login">立即登录</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 选配弹窗 -->
+    <div id="configureModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>在线选配</h2>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="configure-section">
+                    <h3>外观颜色</h3>
+                    <div class="color-options">
+                        <button class="color-btn active" data-color="black" style="background: #1a1a1a"></button>
+                        <button class="color-btn" data-color="white" style="background: #f5f5f5"></button>
+                        <button class="color-btn" data-color="red" style="background: #e74c3c"></button>
+                        <button class="color-btn" data-color="blue" style="background: #3498db"></button>
+                        <button class="color-btn" data-color="silver" style="background: #95a5a6"></button>
+                    </div>
+                </div>
+                <div class="configure-section">
+                    <h3>内饰材质</h3>
+                    <div class="material-options">
+                        <button class="material-btn active" data-material="leather">
+                            <span class="material-name">真皮座椅</span>
+                            <span class="material-price">+¥0</span>
+                        </button>
+                        <button class="material-btn" data-material="nappa">
+                            <span class="material-name">Nappa真皮</span>
+                            <span class="material-price">+¥15,000</span>
+                        </button>
+                        <button class="material-btn" data-material="alcantara">
+                            <span class="material-name">Alcantara</span>
+                            <span class="material-price">+¥25,000</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="configure-section">
+                    <h3>选装配置</h3>
+                    <div class="options-list">
+                        <label class="option-item">
+                            <input type="checkbox" data-price="8000">
+                            <span>自动驾驶套件</span>
+                            <span class="option-price">+¥8,000</span>
+                        </label>
+                        <label class="option-item">
+                            <input type="checkbox" data-price="12000">
+                            <span>豪华音响系统</span>
+                            <span class="option-price">+¥12,000</span>
+                        </label>
+                        <label class="option-item">
+                            <input type="checkbox" data-price="5000">
+                            <span>全景天窗</span>
+                            <span class="option-price">+¥5,000</span>
+                        </label>
+                        <label class="option-item">
+                            <input type="checkbox" data-price="3000">
+                            <span>加热通风座椅</span>
+                            <span class="option-price">+¥3,000</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <div class="total-price">
+                    <span>总价：</span>
+                    <span class="price-amount">¥ 899,000</span>
+                </div>
+                <button class="btn btn-primary">提交订单</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
