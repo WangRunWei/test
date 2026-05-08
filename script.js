@@ -392,9 +392,9 @@ function showNotification(message, type = 'info') {
         top: '90px',
         right: '20px',
         padding: '14px 20px',
-        background: type === 'success' ? '#00C853' :
-                    type === 'error' ? '#F44336' :
-                    '#FF6900',
+        background: type === 'success' ? '#4CAF50' :
+                    type === 'error' ? '#757575' :
+                    '#333333',
         color: '#FFFFFF',
         borderRadius: '8px',
         fontWeight: '500',
@@ -551,7 +551,7 @@ function initDynamicEffects() {
         top: 0;
         left: 0;
         height: 2px;
-        background: #FF6900;
+        background: #333333;
         z-index: 10001;
         transition: width 0.1s ease;
     `;

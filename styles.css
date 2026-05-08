@@ -7,31 +7,31 @@
    CSS变量定义
    ==================== */
 :root {
-  /* 主色调 - 小米橙 */
-  --primary: #FF6900;
-  --primary-dark: #E55C00;
-  --primary-light: #FF8533;
-  --primary-hover: #FF8533;
+  /* 主色调 - 深灰 */
+  --primary: #333333;
+  --primary-dark: #1a1a1a;
+  --primary-light: #555555;
+  --primary-hover: #444444;
 
   /* 辅助色 */
   --secondary: #191919;
 
-  /* 背景色 - 极简白 */
+  /* 背景色 - 白灰搭配 */
   --bg-primary: #FFFFFF;
-  --bg-secondary: #F7F7F7;
-  --bg-tertiary: #FAFAFA;
+  --bg-secondary: #F2F2F2;
+  --bg-tertiary: #F8F8F8;
   --bg-card: #FFFFFF;
 
-  /* 文字色 - 黑色系 */
-  --text-primary: #191919;
+  /* 文字色 - 灰色系 */
+  --text-primary: #1a1a1a;
   --text-secondary: #666666;
   --text-muted: #999999;
-  --text-light: #B0B0B0;
+  --text-light: #CCCCCC;
 
   /* 功能色 */
-  --success: #00C853;
-  --warning: #FF9800;
-  --error: #F44336;
+  --success: #4CAF50;
+  --warning: #9E9E9E;
+  --error: #757575;
 
   /* 字体 - 小米使用的中文字体 */
   --font-display: 'MiSans', 'PingFang SC', 'Microsoft YaHei', sans-serif;
